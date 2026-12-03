@@ -6,4 +6,4 @@ Disallow: /images/
 
 Allow: /
 
-Sitemap: https://keshanotkesh.github.io/laba8/sitemap.xml
+Sitemap: https://keshanotkesh.github.io/lab8/sitemap.xml
